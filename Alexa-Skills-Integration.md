@@ -50,15 +50,13 @@ Response Code | Description
 		"code": 200,
 		"message": "OK"
 	},
-	"content": {
-		"entryTransition": { "url": "http://...", "ssml": "<audio ..." },
-		"message":         { "url": "http://...", "ssml": "<audio ..." },
-		"exitTransition":  { "url": "http://...", "ssml": "<audio ..." }
+	"content": { 
+                "url": "http://...",
+                "ssml": "<audio ..."
 	}
 }
 ```
-The main message of the advertiser resides in `[content][message]`. If you're an AudioPlayer skill you can use the `url`, or else you can directly drop in the `ssml`.<br> 
-`[content][entryTransition]` and `[content][exitTransition]` are optionally present in the response if you configured transitions for this advertiser with SageLink.
+The main message of the advertiser resides in `[content]`. If you're an AudioPlayer skill you can use the `url`, or else you can directly drop in the `ssml`.
 
 ## 4. Control and Serve Ads
 Once integration is verified, the SageLink team works with you to initiate the ad experience for your Skill as follows:
