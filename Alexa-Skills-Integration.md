@@ -15,14 +15,14 @@ Fill out the [Beta Signup Form](https://goo.gl/forms/BjvYdccc7kdftzC62) or reach
 When onboarded, you are provided with the following:
 * `Application-ID` which identifies your Skill
 * `API-Key` for the Production environment
-* `API-Key` for the Test/Sandbox environment
+* `API-Key` for the Integration environment
 
 ## 3. Integrate API
 Choose where you would prefer ad placement to occur in your Skill logic and send a request to the SageLink API to create an impression slot. If an ad is matched, you will be returned the details of the ad to serve for that slot (as an audio URL or SSML). For most users, that's it!
 
 ### Request
 <pre>
-POST http://api.sagelink.io/<b>[prod|test]</b>/impressions
+POST http://api.sagelink.io/<b>[prod|int]</b>/impressions
 Headers: x-api-key:<b>[API-Key]</b>
 </pre>
 
